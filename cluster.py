@@ -3,9 +3,8 @@ def cluster(graph, weights, level):
     visited = set()
     clusters = []
 
-    for vertex in graph.vertices():
+    for vertex in graph.nodes:
         if vertex not in visited:
-
             current_cluster = set()
             queue = [vertex]
             visited.add(vertex)
